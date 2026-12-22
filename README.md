@@ -88,13 +88,19 @@ The 2025 course project (48 h) that earned a **special mention**. I processed **
 
 > **Why there is no repository link here:** the dataset included operator production and drilling records, and it is not mine to publish. The public, reproducible version — rebuilt on Argentina's open well-production dataset (CC-BY-4.0) — is the project in progress below. *Not publishing another company's operational data is part of the job.*
 
+### ⛏️ [vaca-muerta-frac-sand-decisions](https://github.com/Lucas-Arteaga/vaca-muerta-frac-sand-decisions) — frac sand in Vaca Muerta
+
+Final project of the Talento Tech Machine Learning course (Aug–Dec 2026), built on public fracturing and production data from Secretaría de Energía: **539 oil wells** with 12 months of production. A sand-demand model (Gradient Boosting, **R² 0.74 on unseen wells**); **+10% sand per metre is associated with +7.4% oil** (range 3.0–12.3%); and an economic call: more sand has a positive but not guaranteed expected value, local sand only pays if it loses less than 3.2% of production, and imported sand is not justified. Ships with a one-page decision memo and a Python library with 45 tests and CI.
+
+`Python` · `pandas` · `Machine learning` · `CI`
+
 ### 🔬 [well-production-data-mining](https://github.com/Lucas-Arteaga/well-production-data-mining)
 
 CRISP-DM data mining over official Argentine per-well production data: business filters, percentile-based categorisation, a 20×20 Self-Organizing Map with KMeans over the SOM weights, and cluster profiling with radar charts.
 
 `Python` · `pandas` · `MiniSom` · `scikit-learn` · `Jupyter`
 
-### 🔨 In progress — well-production-analytics
+### 🔨 In progress — [well-production-analytics](https://github.com/Lucas-Arteaga/well-production-analytics)
 
 A reproducible production analytics pipeline over Argentina's **official open well-production dataset** (Secretaría de Energía, **CC-BY-4.0**): validated ingestion of multi-year files, data-quality reporting, basin and operator profiling, and GOR modelling. Public data, so anyone can run it — and nothing confidential to hide behind.
 
@@ -136,7 +142,7 @@ Four things I actually do, every time:
 - **Site** — [lucas-arteaga.github.io](https://lucas-arteaga.github.io/) — the same information, laid out properly
 - **Email** — [larteaga@fi.uba.ar](mailto:larteaga@fi.uba.ar)
 - **Based in** Buenos Aires · open to relocation to **Neuquén** (Vaca Muerta)
-- **Languages** — Spanish (native) · English (professional working proficiency)
+- **Languages** — Spanish (native) · English (intermediate, B1, improving with ongoing classes)
 
 <div align="center">
 <sub>Open to Petroleum Engineering, production data, well operations and technical automation roles.</sub>
@@ -170,6 +176,12 @@ Estudiante de quinto año de Ingeniería en Petróleo (UBA), trabajando a tiempo
 - **125.018** registros que sobrevivieron a una política de limpieza documentada (se descartó producción no física y se acotaron outliers en el percentil 99,5).
 - **5 modelos** de regresión comparados con validación cruzada de 5 folds, con decisión de costo-beneficio y no sólo un ranking.
 
+## 📂 Proyectos públicos
+
+- **[Arena de fractura en Vaca Muerta](https://github.com/Lucas-Arteaga/vaca-muerta-frac-sand-decisions)** — proyecto final del curso de Machine Learning de Talento Tech (ago–dic 2026): 539 pozos petrolíferos, modelo de demanda de arena con R² 0,74 en pozos no vistos, +10% de arena por metro asociado a +7,4% de petróleo, y evaluación económica de arena local vs. importada. Incluye memo de decisión y 45 pruebas con CI.
+- **[Análisis de producción por pozo](https://github.com/Lucas-Arteaga/well-production-analytics)** — pipeline reproducible sobre el dataset oficial de producción por pozo (CC-BY-4.0).
+- **[Minería de datos de producción](https://github.com/Lucas-Arteaga/well-production-data-mining)** — CRISP-DM, mapa autoorganizado y perfiles de clusters.
+
 ## 🎓 Certificaciones
 
 | Certificación | Emisor | Año | Horas |
@@ -198,6 +210,6 @@ Estudiante de quinto año de Ingeniería en Petróleo (UBA), trabajando a tiempo
 - **Sitio** — [lucas-arteaga.github.io](https://lucas-arteaga.github.io/) — la misma información, mejor presentada
 - **Email** — [larteaga@fi.uba.ar](mailto:larteaga@fi.uba.ar)
 - **Base** Buenos Aires · con disponibilidad de relocalización a **Neuquén** (Vaca Muerta)
-- **Idiomas** — español (nativo) · inglés (competencia profesional)
+- **Idiomas** — español (nativo) · inglés (intermedio, B1, en mejora con clases)
 
 </details>
